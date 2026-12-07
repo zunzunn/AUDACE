@@ -43,7 +43,7 @@ function RoomSequence() {
       <div className="plan-wrap"><svg className="floor-plan" viewBox="0 0 360 300" role="img" aria-label={`Conceptual floor plan, ${rooms[active].name} highlighted. Use the room buttons below to explore.`}>
         <defs><pattern id="stone" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 7L7 0" stroke="currentColor" strokeWidth="0.3" opacity="0.25"/></pattern></defs>
         <path d="M30 35H330V265H30Z" fill="none" stroke="currentColor" strokeWidth="3"/>
-        <path d="M40 45H190V150H40Z" className={active === 0 ? 'plan-active' : 'plan-room'}/><path d="M40 160H320V255H40Z" className={active === 1 ? 'plan-active' : 'plan-room'}/><path d="M200 45H320V150H200Z" className={active === 2 ? 'plan-active' : 'plan-room'}/>
+        <path d="M40 45H190V150H40Z" fill={active === 0 ? '#b9c2a9' : '#ece9df'}/><path d="M40 160H320V255H40Z" fill={active === 1 ? '#b9c2a9' : '#ece9df'}/><path d="M200 45H320V150H200Z" fill={active === 2 ? '#b9c2a9' : '#ece9df'}/>
         <path d="M195 35V155M30 155H95M125 155H240M270 155H330" stroke="currentColor" strokeWidth="3"/>
         <path d="M52 60h70v30H52zM52 95h30v35H52zM105 100h55v30h-55zM232 65h60v50h-60zM232 115v15m60-15v15" stroke="currentColor" fill="none"/>
         <path d="M60 180h125v55H60z" fill="url(#stone)" stroke="currentColor" strokeWidth="0.5"/>
@@ -51,7 +51,7 @@ function RoomSequence() {
         <text x="140" y="75">01</text><text x="105" y="212">02</text><text x="279" y="140">03</text><path d="M340 35V12l-4 8m4-8 4 8" stroke="currentColor"/><text x="337" y="8" fontSize="8">N</text>
       </svg><span className="plan-note">Ground floor · Illustrative plan</span></div>
       <div className="room-buttons" aria-label="Explore the rooms">{rooms.map((room, i) => <button key={room.name} className={active === i ? 'active' : ''} aria-pressed={active === i} aria-controls="room-photo" onClick={() => { manual.current = true; setActive(i); }}><span className="room-index">0{i + 1}</span><span>{room.name}</span><span className="room-area">{room.area}</span></button>)}</div>
-    </div><div className="room-image" id="room-photo"><div className="room-photo-stack">{rooms.map((room, i) => <motion.div key={room.name} className="room-layer" animate={{ opacity: active === i ? 1 : 0 }} transition={{ duration: reduced ? 0 : 0.65 }} aria-hidden={active !== i}><Photo slot={room.photo}/></motion.div>)}</div><div className="room-caption" aria-live="polite"><span>{rooms[active].photo.caption}</span><span className="tabular-nums">0{active + 1} / 03</span></div><p className="room-description">{rooms[active].text}</p></div></div>
+    </div><div className="room-image" id="room-photo"><div className="room-photo-stack">{rooms.map((room, i) => <div key={room.name} className="room-layer" hidden={active !== i}><Photo slot={room.photo}/></div>)}</div><div className="room-caption" aria-live="polite"><span>{rooms[active].photo.caption}</span><span className="tabular-nums">0{active + 1} / 03</span></div><p className="room-description">{rooms[active].text}</p></div></div>
   </section>;
 }
 function Evening() {
