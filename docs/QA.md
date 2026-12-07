@@ -28,4 +28,13 @@ Reduced-motion implementation was reviewed in code: Lenis does not initialize, p
 
 ## Demo boundaries
 
-The brand, listing, location, dimensions and floor plan are fictional. Four locally hosted generated images form the visual prototype; several room slots reuse crops. The inquiry form has no backend and does not send or persist data. No public deployment or Git push has been performed.
+The brand, listing, location, dimensions and floor plan are fictional. Four locally hosted generated images form the visual prototype; several room slots reuse crops. The inquiry form has no backend and does not send or persist data. No public deployment has been performed. The initial showcase commits were pushed to origin/main.
+
+## Workflow simulation checks
+
+- `npm run build` passed with the four new features: approximately 412 KB JS / 130 KB gzip and 29 KB CSS / 8 KB gzip.
+- `npm test`: 7/7 pass. Covers Mallorca date rollover, leap day, reserved-slot conflicts and same-booking edits, 45-minute itineraries, personalized follow-up content, calendar timezone/demo markers and HTML escaping.
+- Native Safari: Plan my viewing opens with modal semantics, selected-interest controls and the expected 45-minute itinerary.
+- The active Safari state changed during the next action, interrupting the browser walkthrough. Booking confirmation, cancellation, draft generation/copy, brochure download and the new 390px dialog layout still require a full browser pass. No claim of complete visual verification is made.
+- No extra browser dependencies or services are required. Workflow state is React memory only; no localStorage, backend, paid AI, real calendar bookings, email sending or public publishing.
+- Calendar and draft downloads require a user click. The brochure embeds a local image and escapes user-entered text. Copy failure provides a download/manual-selection fallback.
