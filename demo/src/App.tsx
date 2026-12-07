@@ -4,6 +4,7 @@ import { motion, useReducedMotion, useScroll, useTransform } from 'motion/react'
 import Lenis from 'lenis';
 import 'lenis/dist/lenis.css';
 import { media } from './media';
+import Experience from './Experience';
 import type { MediaSlot } from './media';
 
 function Photo({ slot, className = '', eager = false }: { slot: MediaSlot; className?: string; eager?: boolean }) {
@@ -97,6 +98,7 @@ export default function App() {
   <RoomSequence/>
   <section id="details" className="materials section-pad"><Reveal className="material-copy"><span className="eyebrow">Beauty in the quiet details</span><h2>Nothing excess.<br/><em>Everything felt.</em></h2><p>Cool stone underfoot. The grain of oak beneath your hand. Linen catching the afternoon breeze. A palette borrowed from the landscape, made to grow more beautiful with time.</p><div className="swatches"><div><i className="swatch stone"/>Travertine</div><div><i className="swatch oak"/>Natural oak</div><div><i className="swatch linen"/>Linen</div></div></Reveal><Reveal className="material-image"><Photo slot={media.material}/><span className="image-caption">A study in texture, warmth, and restraint.</span></Reveal></section>
   <Evening/>
+  <Experience/>
   <section className="closing section-pad"><Reveal><span className="eyebrow">A rare place to call your own</span><h2>Your next chapter,<br/><em>beautifully unwritten.</em></h2><p>Discover Casa Oliva in person.<br/>We would love to show you around.</p><button className="primary-button" onClick={() => setInquiry(true)}>Arrange a private viewing</button><span className="closing-note">Personal. Private. At your pace.</span></Reveal></section></main>
   <footer><div className="footer-top"><a href="#" className="wordmark">serein<span>ESTATES</span></a><p>Exceptional homes.<br/>Thoughtfully selected.</p><a href="#residence">Back to the residence</a></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Serein Estates · A fictional property showcase</span><span>DESIGNED BY <b>AUDACE</b></span></div></footer><Inquiry open={inquiry} onClose={() => setInquiry(false)}/></>;
 }
