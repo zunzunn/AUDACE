@@ -14,7 +14,7 @@ Parchment #F5F0E8, ink #181B18, forest #2D6A4F, antique gold #D4A017. Gold is de
 2. Architectural introduction, property facts and asymmetric courtyard/detail images.
 3. Quiet interactive floor plan and synchronized room photographs.
 4. Tactile material study: stone, oak, linen and natural light.
-5. Cinematic dusk chapter with a controlled split-plate reveal; a true day/night dissolve requires a matching approved image pair.
+5. Cinematic dusk chapter with a scroll-linked day-to-night dissolve using a generated matching-camera image pair. Reduced-motion visitors see the dusk composition directly.
 6. Private-viewing invitation and a slide-over inquiry form.
 
 ## Motion
