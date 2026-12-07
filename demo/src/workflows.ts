@@ -26,8 +26,7 @@ Kind regards,
 The Serein Estates team
 
 Demo draft — no appointment has been booked and no email has been sent.`; }
-const icsEscape = (value: string) => value.replace(/\/g, '\\').replace(/?
-/g, '\n').replace(/,/g, '\,').replace(/;/g, '\;');
+const icsEscape = (value: string) => value.replace(/\\/g, '\\\\').replace(/\r?\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
 export function calendarFile(v: Viewing) {
  const start = v.date.replaceAll('-', '') + 'T' + v.time.replace(':', '') + '00';
  return ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Audace//Viewing Demo//EN','BEGIN:VEVENT',`UID:${v.id}@audace.demo`,`DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')}`,`DTSTART;TZID=Europe/Madrid:${start}`,'DURATION:PT45M','SUMMARY:DEMO - Casa Oliva viewing',`DESCRIPTION:${icsEscape('Simulated appointment only. No real booking. Interests: ' + v.spaces.join(', '))}`,'END:VEVENT','END:VCALENDAR'].join('\r\n');
