@@ -5,6 +5,6 @@ export const media = {
   living: { src: '/images/living.webp', alt: 'Linen seating and an oak coffee table in a sunlit living room opening to the courtyard', aspectRatio: '4 / 3', focalPoint: '50% 55%', caption: 'The living room · Open to the elements' },
   terrace: { src: '/images/villa-day.webp', alt: 'A shaded terrace beside the pool and sea', aspectRatio: '4 / 3', focalPoint: '75% 65%', caption: 'The terrace · A little closer to the sea' },
   retreat: { src: '/images/living.webp', alt: 'A quiet reading corner with natural linen and warm timber', aspectRatio: '4 / 3', focalPoint: '80% 55%', caption: 'The reading room · Space to slow down' },
-  material: { src: '/images/living.webp', alt: 'Warm oak, soft linen and natural stone in the villa’s living space', aspectRatio: '4 / 5', focalPoint: '30% 85%', caption: 'Honest materials. Beautiful with time.' },
+  material: { src: '/images/material.webp', alt: 'Aged brass lamp and ceramic olive vase on an oak console against sunlit textured plaster', aspectRatio: '4 / 5', focalPoint: '50% 60%', caption: 'Honest materials. Beautiful with time.' },
   dusk: { src: '/images/villa-dusk.webp', alt: 'Casa Oliva at blue hour, warm interior lights reflected in the pool', aspectRatio: '16 / 9', focalPoint: '50% 56%', caption: 'The same place. A different feeling.' },
 } satisfies Record<string, MediaSlot>;
