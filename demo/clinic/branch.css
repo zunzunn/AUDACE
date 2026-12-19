@@ -1,0 +1,24 @@
+section[id]{scroll-margin-top:85px}
+.hero__portrait img{object-position:center}
+.wide .hero__portrait{aspect-ratio:4/3}
+.section:nth-of-type(odd){background:var(--bg-offwhite)}
+.section-body p+ p,.section-body .btn{margin-top:1rem}
+.section-body p{max-width:62ch;line-height:1.65}
+.branch-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.branch-gallery img{width:100%;height:100%;object-fit:cover}
+.branch-gallery a{aspect-ratio:4/5;overflow:hidden}
+details{padding:20px 0;border-bottom:1px solid var(--border)}
+summary{font-weight:600;cursor:pointer}
+details p{margin-top:12px}
+.site-footer a{color:white}
+.site-footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:18px}
+.brand__mark{font-size:26px;color:white}
+@media(max-width:1050px){.site-nav{display:none}}
+@media(max-width:600px){
+ .branch-gallery{grid-template-columns:1fr}
+ .branch-gallery a{aspect-ratio:auto}
+ .header-inner .btn{padding:0 10px;font-size:13px}
+ .brand__mark{display:none}
+ .hero__actions{align-items:flex-start}
+}
+.mobile-clinic-strip .link-underline{color:white}
