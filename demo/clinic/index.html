@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Siri Diagnostic Lab | Find a branch</title>
+<link rel="stylesheet" href="siri.css">
+<script defer src="branches.js"></script>
+<script defer src="finder.js"></script>
+<header><div class="wrap bar">
+<a href="./index.html"><img width="208" src="logo.png" alt="Siri Diagnostic Lab"></a>
+<nav><a href="#branches">Branches</a><a href="#services">Services</a><a href="#visit">Your visit</a></nav>
+<a class="outline" href="tel:+917844998844"><svg viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1Q5 18 3 6q0-3 1-3Z"/></svg>Call main lab</a>
+</div></header>
+<main>
+<section class="welcome"><div class="wrap grid">
+<div><small>Welcome to Siri Diagnostic Lab</small>
+<h1>Reliable diagnostics<br> <em>close to home.</em></h1>
+<p>Since 2020, our Ballari-based team has made affordable lab testing available across five branches in Karnataka. Walk in for a blood test or a health checkup.</p>
+<button id="locate"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></svg>Find my nearest branch</button>
+<a class="browse" href="#branches">View all five ↓</a>
+</div>
+<figure><img id="photo" src="lab7.webp" alt="Testing instruments at Gangavathi">
+<figcaption><span id="caption" aria-live="polite">Gangavathi lab</span>
+<button aria-label="Previous photo" id="prev">←</button><button aria-label="Next photo" id="next">→</button></figcaption>
+</figure></div></section>
+<section class="wrap block" id="branches" tabindex="-1">
+<small>Our locations</small><h2>Choose a branch</h2>
+<p id="status" role="status">Select a location for opening hours, directions and phone numbers.</p>
+<div id="list"></div></section>
+<section class="wrap block" id="services"><small>Our services</small><h2>Laboratory testing</h2>
+<p>Our network offers hematology, clinical biochemistry, clinical pathology, immunology, serology, microbiology, histopathology, cytology, oncopathology and molecular biology.</p>
+<p>Call your branch to check availability and sample collection times for a specific test.</p></section>
+<section class="wrap block" id="visit"><small>Your visit</small><h2>Before you arrive</h2>
+<p>Walk-ins are welcome. Bring your doctor’s prescription and check with the lab about any preparation for your test. We send WhatsApp reports only to the number you register.</p>
+<a href="tel:+919625436080">Call for home collection in Ballari ↗</a></section>
+</main>
+<footer><div class="wrap">Siri Diagnostic Lab · Vijayanagara Health Care Private Limited<br><a href="mailto:admin@siridiagnostics.com">admin@siridiagnostics.com</a></div></footer>
+</html>

@@ -38,3 +38,6 @@ The brand, listing, location, dimensions and floor plan are fictional. Four loca
 - The active Safari state changed during the next action, interrupting the browser walkthrough. Booking confirmation, cancellation, draft generation/copy, brochure download and the new 390px dialog layout still require a full browser pass. No claim of complete visual verification is made.
 - No extra browser dependencies or services are required. Workflow state is React memory only; no localStorage, backend, paid AI, real calendar bookings, email sending or public publishing.
 - Calendar and draft downloads require a user click. The brochure embeds a local image and escapes user-entered text. Copy failure provides a download/manual-selection fallback.
+
+### Siri Diagnostic Lab landing page
+Standalone demo/clinic/index.html. Chromium at 390 and 1440 px with reduced motion passed overflow checks, manual branch expansion, photo navigation, simulated location denial and nearest-branch selection at each of five supplied pins. Real GPS and external calls were not tested. Parent demo npm run build passed separately. Serve the standalone page over HTTPS or localhost for location access.
