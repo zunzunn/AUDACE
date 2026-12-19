@@ -1,7 +1,7 @@
 *{box-sizing:border-box}
 body{margin:0;color:#241937;font:16px/1.6 system-ui,sans-serif;--purple:#6432a3}
 .wrap{width:min(1140px,90%);margin:auto}
-.bar,nav,a,button,summary,figcaption{display:flex;align-items:center;gap:10px}
+.bar,nav,a,button,.branch-link,figcaption{display:flex;align-items:center;gap:10px}
 .bar,figcaption{justify-content:space-between}
 .bar{height:88px}
 nav{gap:38px}
@@ -25,17 +25,17 @@ p,.info{color:#574f66;max-width:720px}
 figure{margin:0;position:relative;border-radius:26px;overflow:hidden;height:410px}
 figure img{width:100%;height:100%;object-fit:cover}
 figcaption{position:absolute;inset:auto 0 0;color:white;background:linear-gradient(transparent,#160d2ceb);padding:65px 22px 20px;font-weight:600}
-figcaption span,summary span{margin-right:auto}
+figcaption span,.branch-link span{margin-right:auto}
 figcaption button{padding:0;justify-content:center;font-size:21px;min-height:44px;width:44px;background:#26194088;border-color:white}
 .block{padding:54px 0;border-bottom:1px solid #e5e0eb}
 h2{font-size:clamp(36px,4vw,48px);margin:14px 0}
 #list{margin-top:25px}
-details{border-top:1px solid #e5e0eb}
-summary{cursor:pointer;list-style:none;padding:20px 4px;font-size:19px;font-weight:600}
-summary::-webkit-details-marker{display:none}
-summary:after{content:'+';font:24px system-ui}
-details[open] summary:after{content:'−'}
-summary:hover,summary svg,summary:after{color:var(--purple)}
+.branch-link{border-top:1px solid #e5e0eb;width:100%;color:inherit}
+.branch-link{cursor:pointer;list-style:none;padding:20px 4px;font-size:19px;font-weight:600}
+.branch-link::-webkit-details-marker{display:none}
+.branch-link:after{content:'→';font:24px system-ui}
+
+.branch-link:hover,.branch-link svg,.branch-link:after{color:var(--purple)}
 b{background:#f1eafa;color:#532486;font:600 13px system-ui;padding:6px 10px;border-radius:18px}
 .info{padding:0 0 16px 35px}
 footer{background:#f8f6fe;padding:36px 0}
@@ -52,7 +52,7 @@ figure{height:clamp(200px,56vw,340px)}
 h1{font-size:clamp(35px,10vw,58px);margin:16px 0}
 small{letter-spacing:1px;font-size:11px}
 .block{padding:34px 0}
-summary{font-size:16px;gap:6px}
+.branch-link{font-size:16px;gap:6px}
 b{font-size:12px;max-width:100px;text-align:center}
 #locate{margin-right:10px;padding:0 16px}
 .browse{margin:0;font-size:14px}

@@ -15,14 +15,11 @@ function render(rows) {
   byId('list').innerHTML = rows.map((b,i) => {
     const ranked = b.distance !== undefined
     const nearest = ranked && i === 0
-    return `<details ${nearest ? 'open' : ''}>
-      <summary><svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
+    return `<a class="branch-link" href="${b.slug}.html">
+      <svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
       <span>${b.name}</span>
-      ${ranked ? '<b>'+(nearest?'Nearest · ':'')+b.distance.toFixed(1)+' km</b>' : b===branches[0]?'<b>Main lab</b>':''}</summary>
-      <div class="info">${b.address}<br>${b.hours || 'Daily 7 am – 11 pm'}
-      <div><a href="tel:+91${b.phone}">Call ${b.phone}</a>
-      <a href="https://www.google.com/maps/dir/?api=1&destination=${b.lat},${b.lng}">Get directions ↗</a></div></div>
-    </details>`
+      ${ranked ? '<b>'+(nearest?'Nearest · ':'')+b.distance.toFixed(1)+' km</b>' : b.slug==='talur-road'?'<b>Main lab</b>':''}
+    </a>`
   }).join('')
 }
 render(branches)

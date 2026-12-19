@@ -41,3 +41,6 @@ The brand, listing, location, dimensions and floor plan are fictional. Four loca
 
 ### Siri Diagnostic Lab landing page
 Standalone demo/clinic/index.html. Chromium at 390 and 1440 px with reduced motion passed overflow checks, manual branch expansion, photo navigation, simulated location denial and nearest-branch selection at each of five supplied pins. Real GPS and external calls were not tested. Parent demo npm run build passed separately. Serve the standalone page over HTTPS or localhost for location access.
+
+### Dedicated Siri branch pages
+The branch chooser now links to five standalone pages, replacing the earlier inline expansion. Chromium at 390 and 1440 px with reduced motion passed simulated S N Pete nearest selection, all five manual links, matching headings, gallery image loads, internal anchors and return navigation. No horizontal overflow observed. Parent build passed separately. Phone, WhatsApp and email links were not sent or dialled.
