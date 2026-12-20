@@ -4,7 +4,7 @@ const clinicMedia = {
     "src": "logo.png",
     "caption": "Siri Diagnostic Lab",
     "alt": "Siri Diagnostic Lab",
-    "aspectRatio": "771 / 180",
+    "aspectRatio": "380 / 84",
     "focalPoint": "50% 50%"
   },
   "award": {
@@ -339,8 +339,8 @@ const clinicMedia = {
   "slides": [
     {
       "src": "lab7.webp",
-      "caption": "Hospete laboratory",
-      "alt": "Hospete laboratory",
+      "caption": "Gangavathi laboratory",
+      "alt": "Gangavathi laboratory",
       "aspectRatio": "4 / 3",
       "focalPoint": "50% 50%"
     },
@@ -353,8 +353,8 @@ const clinicMedia = {
     },
     {
       "src": "lab14.webp",
-      "caption": "Gangavathi laboratory",
-      "alt": "Gangavathi laboratory",
+      "caption": "Hospete laboratory",
+      "alt": "Hospete laboratory",
       "aspectRatio": "4 / 3",
       "focalPoint": "50% 50%"
     },

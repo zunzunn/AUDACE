@@ -22,3 +22,33 @@ details p{margin-top:12px}
  .hero__actions{align-items:flex-start}
 }
 .mobile-clinic-strip .link-underline{color:white}
+
+.section-body,.section-intro,.hero__content{min-width:0;overflow-wrap:anywhere}
+.portrait{object-fit:cover;border-radius:50%;margin-bottom:14px}
+.branch-gallery a{aspect-ratio:4/3;background:#eee;display:block}
+.branch-gallery img{transition:transform .2s}
+.branch-gallery a:hover img{transform:scale(1.035)}
+#viewer{width:min(92vw,960px);padding:12px;background:#11241f;color:white;border:none}
+#viewer::backdrop{background:#001912db}
+#viewer button{min-width:46px;min-height:46px;background:transparent;border:1px solid #ffffff88;cursor:pointer}
+#viewer button:focus-visible{outline-color:white}
+#dismiss{display:block;margin:0 0 12px auto;padding:0 15px}
+#large{height:65vh;width:100%;object-fit:contain}
+.viewer-controls{display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:center;padding-top:12px}
+.tours,.request{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.tours figure{margin:0}
+.tours video{width:100%;aspect-ratio:9/16;background:#11241f}
+.tours figcaption{font-size:.92rem}
+.request label{font-weight:600}
+.request select{display:block;width:100%;min-height:48px;border:1px solid #788780;margin-top:8px;padding:8px;background:white;border-radius:4px;font-weight:400}
+#request-hours,#request-mail+p{margin-top:18px}
+#timings p a,#book p a,#faq p a,#visit p a,#records p a{color:var(--accent)}
+@media(max-width:1150px){.site-nav{display:none}}
+@media(max-width:600px){
+ .request,.tours{grid-template-columns:1fr}
+ .branch-gallery{grid-template-columns:repeat(2,1fr)}
+ .branch-gallery a:first-child{grid-column:1/-1}
+ .brand img{max-width:46vw}
+ .service-row__link{gap:.6rem}
+}
+@media(prefers-reduced-motion:reduce){.branch-gallery a:hover img{transform:none}}

@@ -4,35 +4,46 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Siri Diagnostic Lab | Find a branch</title>
 <link rel="stylesheet" href="siri.css">
+<script defer src="media.js"></script>
 <script defer src="branches.js"></script>
 <script defer src="finder.js"></script>
 <header><div class="wrap bar">
 <a href="./index.html"><img width="208" src="logo.png" alt="Siri Diagnostic Lab"></a>
-<nav><a href="#branches">Branches</a><a href="#services">Services</a><a href="#visit">Your visit</a></nav>
+<nav><a href="#branches">Branches</a><a href="#services">Services</a><a href="packages.html">Packages</a><a href="team.html">Our team</a><a href="#visit">Your visit</a></nav>
 <a class="outline" href="tel:+917844998844"><svg viewBox="0 0 24 24"><path d="M4 3h4l2 5-3 2q2 5 7 7l2-3 5 2v4q0 2-4 1Q5 18 3 6q0-3 1-3Z"/></svg>Call main lab</a>
 </div></header>
 <main>
 <section class="welcome"><div class="wrap grid">
 <div><small>Welcome to Siri Diagnostic Lab</small>
-<h1>Reliable diagnostics<br> <em>close to home.</em></h1>
+<h1>Reliable Diagnostics<br> <em>at Affordable Prices.</em></h1>
 <p>Since 2020, our Ballari-based team has made affordable lab testing available across five branches in Karnataka. Walk in for a blood test or a health checkup.</p>
 <button id="locate"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3"/></svg>Find my nearest branch</button>
 <a class="browse" href="#branches">View all five ↓</a>
+<a class="package-link" href="packages.html">Compare health check packages →</a>
 </div>
 <figure><img id="photo" src="lab7.webp" alt="Testing instruments at Gangavathi">
-<figcaption><span id="caption" aria-live="polite">Gangavathi lab</span>
+<figcaption><span id="caption" aria-live="polite">Gangavathi laboratory</span>
 <button aria-label="Previous photo" id="prev">←</button><button aria-label="Next photo" id="next">→</button></figcaption>
 </figure></div></section>
 <section class="wrap block" id="branches" tabindex="-1">
 <small>Our locations</small><h2>Choose a branch</h2>
 <p id="status" role="status">Select a branch to see its team, photos, opening hours and directions.</p>
-<div id="list"></div></section>
+<div id="list"></div>
+<noscript><a href="talur-road.html">Talur Road</a><a href="sn-pete.html">S N Pete</a><a href="hospete.html">Hospete</a><a href="gangavathi.html">Gangavathi</a><a href="sindhanur.html">Sindhanur</a></noscript></section>
 <section class="wrap block" id="services"><small>Our services</small><h2>Laboratory testing</h2>
-<p>Our network offers hematology, clinical biochemistry, clinical pathology, immunology, serology, microbiology, histopathology, cytology, oncopathology and molecular biology.</p>
-<p>Call your branch to check availability and sample collection times for a specific test.</p></section>
+<p>Explore the ten specialties across the Siri network. Your branch can confirm which tests are available locally and when to give your sample.</p>
+<div class="service-grid" id="specialties"></div>
+<p id="equipment"></p>
+<a class="action" href="packages.html">Compare all 11 packages →</a></section>
 <section class="wrap block" id="visit"><small>Your visit</small><h2>Before you arrive</h2>
-<p>Walk-ins are welcome. Bring your doctor’s prescription and check with the lab about any preparation for your test. We send WhatsApp reports only to the number you register.</p>
-<a href="tel:+919625436080">Call for home collection in Ballari ↗</a></section>
+<p>Walk-ins are welcome during collection hours. Bring your doctor’s prescription and a phone number for registration. To request an appointment, choose a branch above or email the team.</p>
+<div id="policies"></div>
+</section>
+<section class="wrap block"><small>Our story</small><h2>Founded in Ballari</h2>
+<p>Satish Kumar M and Prabhu Kumar P opened Siri in October 2020 near Durgamma Gudi. Our first lab was 600 sq ft. Today, our National Reference Laboratory on Talur Road spans 4,000 sq ft.</p>
+<a href="team.html">Meet the team and read our story →</a></section>
 </main>
-<footer><div class="wrap">Siri Diagnostic Lab · Vijayanagara Health Care Private Limited<br><a href="mailto:admin@siridiagnostics.com">admin@siridiagnostics.com</a></div></footer>
+<footer><div class="wrap">Siri Diagnostic Lab · Vijayanagara Health Care Private Limited
+<a href="mailto:siridiagnosticlab@gmail.com">siridiagnosticlab@gmail.com</a>
+<a href="mailto:admin@siridiagnostics.com">admin@siridiagnostics.com</a></div></footer>
 </html>

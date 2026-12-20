@@ -43,7 +43,7 @@ const profiles = {
 }
 document.querySelector('#team').innerHTML = Object.entries(profiles).map(([key, [role, ...paragraphs]]) => {
   const {src, caption} = clinicMedia.portraits[key]
-  return `<article id="${key}" class="profile"><img loading="lazy" src="${src}" alt="" width="144" height="144">
+  return `<article id="${key}" class="profile"><img src="${src}" alt="" width="144" height="144" loading="${key === 'sneha' ? 'eager' : 'lazy'}">
     <div><small>${role}</small><h2>${caption}</h2>
     ${paragraphs.map(text => `<p>${text}</p>`).join('')}</div></article>`
 }).join('')

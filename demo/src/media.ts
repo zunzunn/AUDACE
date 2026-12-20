@@ -44,16 +44,16 @@ const portraits = {
   omkar: 'Dr. Omkar Babu K', satish: 'Satish Kumar M', prabhu: 'Dr. Prabhu Kumar P', ravikiran: 'Dr. Ravikiran K R',
 }
 export const clinicMedia = {
-  logo: clinicPhoto('logo.png', 'Siri Diagnostic Lab', '771 / 180'),
+  logo: clinicPhoto('logo.png', 'Siri Diagnostic Lab', '380 / 84'),
   award: clinicPhoto('photos/talur-road-award.webp', 'Karnataka Business Achievers Awards 2025', '4 / 5'),
   portraits: Object.fromEntries(Object.entries(portraits).map(([key, name]) =>
     [key, clinicPhoto(`photos/${key}.webp`, name, '1 / 1')])),
   galleries: Object.fromEntries(Object.entries(branchPhotos).map(([slug, shots]) =>
     [slug, Object.entries(shots).map(([id, label]) => clinicPhoto(`photos/${slug}-${id}.webp`, label))])),
   slides: [
-    clinicPhoto('lab7.webp', 'Hospete laboratory'),
+    clinicPhoto('lab7.webp', 'Gangavathi laboratory'),
     clinicPhoto('lab33.webp', 'Sindhanur laboratory'),
-    clinicPhoto('lab14.webp', 'Gangavathi laboratory'),
+    clinicPhoto('lab14.webp', 'Hospete laboratory'),
     clinicPhoto('photos/talur-road-2.webp', 'Talur Road reference lab'),
     clinicPhoto('photos/sn-pete-1.webp', 'S N Pete testing bench'),
   ],

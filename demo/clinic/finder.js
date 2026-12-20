@@ -1,12 +1,12 @@
 const byId = id => document.getElementById(id)
-const photos = [['lab7','Gangavathi'], ['lab33','Sindhanur'], ['lab14','Hospete']]
+const photos = clinicMedia.slides
 let slide = 0
 function changePhoto(step) {
   slide = (slide + step + photos.length) % photos.length
-  const [file, city] = photos[slide]
-  byId('photo').src = file + '.webp'
-  byId('photo').alt = 'Testing instruments at ' + city
-  byId('caption').textContent = city + ' lab'
+  const {src, alt, caption} = photos[slide]
+  byId('photo').src = src
+  byId('photo').alt = alt
+  byId('caption').textContent = caption
 }
 byId('prev').onclick = () => changePhoto(-1)
 byId('next').onclick = () => changePhoto(1)
@@ -17,7 +17,7 @@ function render(rows) {
     const nearest = ranked && i === 0
     return `<a class="branch-link" href="${b.slug}.html">
       <svg viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></svg>
-      <span>${b.name}</span>
+      <span>${b.name}<span class="branch-meta"><strong data-status="${b.slug}">${isOpen(b) ? 'Open now' : 'Closed now'}</strong> · ${b.hours}</span></span>
       ${ranked ? '<b>'+(nearest?'Nearest · ':'')+b.distance.toFixed(1)+' km</b>' : b.slug==='talur-road'?'<b>Main lab</b>':''}
     </a>`
   }).join('')
@@ -49,3 +49,20 @@ locate.onclick = () => {
     finish('Sorted by approximate straight-line distance. Driving distances may vary.',rows)
   },fallback,{timeout:10000,enableHighAccuracy:true})
 }
+
+setInterval(() => {
+  for (const row of branches) {
+    document.querySelector(`[data-status="${row.slug}"]`).textContent = isOpen(row) ? 'Open now' : 'Closed now'
+  }
+}, 60000)
+
+byId('specialties').innerHTML = services.map(([title, description]) =>
+  `<div><strong>${title}</strong><br>${description}</div>`).join('')
+byId('equipment').textContent = equipment
+byId('policies').innerHTML = [
+  ['Do I need to fast?', fasting],
+  ['What payments do you accept?', payments],
+  ['How do I arrange home collection?', homeCollection],
+  ['How do I get my reports?', reports + ' For report queries, call ' + reportContacts + '.'],
+  ['How do I raise a concern?', 'Contact ' + complaints + '.'],
+].map(([question, answer]) => `<details><summary>${question}</summary><p>${answer}</p></details>`).join('')

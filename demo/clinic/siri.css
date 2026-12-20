@@ -115,3 +115,6 @@ blockquote{margin:32px 0;padding-left:24px;border-left:3px solid var(--purple);f
  figcaption{padding:45px 14px 14px;font-size:14px}
  figcaption button{flex-shrink:0}
 }
+@media(min-width:851px){
+ .grid h1{font-size:clamp(39px,4.45vw,60px)}
+}
