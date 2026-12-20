@@ -12,7 +12,7 @@ const branches = [
   {
     slug: 'sn-pete', name: 'Ballari · S N Pete', district: 'Ballari',
     facility: 'Level 1 processing lab',
-    address: 'Shop 1, Kinhal Square, 1st Cross Road, opposite Seven Hills Mart, near Cool Corner, S N Pete, Satya Narayana Pet, Ballari, Karnataka 583101',
+    address: 'Shop 1, Kinhal Square, 1st Cross Road, opposite Seven Hills Mart, near Cool Corner, S N Pete, Satya Narayana Pet, Gandhi Nagar, Ballari, Karnataka 583101',
     landmark: 'Ballari Live and Gastro Clinic',
     phone: '9482931334', profile: 'https://www.google.com/maps/place/Siri+Diagnostic+Lab+-+SN+Pete+Ballari/@15.1472417,76.9321528,1211m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bb7116b024c75a5:0x3f02003206a29b4d!8m2!3d15.1472417!4d76.9347277!16s%2Fg%2F11nr557944?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D',
     registration: ['BEL00763ALMDL', '06 May 2025', '05 May 2030'],

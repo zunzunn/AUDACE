@@ -37,7 +37,6 @@ const profiles = {
   ],
   ravikiran: [
     'Biochemistry and microbiology',
-    'MSc Microbiology, PhD Biochemistry (Amity University), PGDIPR and MSc Psychology.',
     'Dr. Ravikiran specialises in biochemistry and microbiology. His experience includes Medilab in Chikkamagalur and VRDL at VIMS.',
   ],
 }

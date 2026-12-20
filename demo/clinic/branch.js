@@ -54,7 +54,7 @@ document.querySelector('#branch').innerHTML = `
 <div class="hero__top-row"><div class="hero__badge"><span class="hero__badge-dot"></span>${branch.facility}</div>
 <div class="clinic-status-badge" id="status"><span class="clinic-status-badge__dot"></span><span id="state"></span></div></div>
 <h1 class="display-title">${name}</h1>
-<p class="lead-text">Walk in for laboratory testing and sample collection at our ${main?'main laboratory in Ballari':name+' branch'}. For test availability or preparation instructions, speak to reception.</p>
+<p class="lead-text">Walk in for laboratory testing and sample collection at our ${main?'main laboratory in Ballari':name+' branch'}. ${main ? 'For test availability or preparation instructions, speak to reception.' : 'Emergency on-call service is available 24 hours a day. For walk-ins, follow the branch hours below.'}</p>
 <div class="hero__actions"><a class="btn btn--primary" href="#book">Plan your visit</a>
 <a class="btn btn--neutral" href="${chat}">WhatsApp</a>${call}</div>
 <a class="link-underline" href="${packageURL}">Compare health check packages →</a>
