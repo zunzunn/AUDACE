@@ -12,6 +12,8 @@ function collect(value) {
   else Object.values(value).forEach(collect)
 }
 collect(clinicMedia)
-for (const path of paths) {
-  cpSync(new URL('../clinic/' + path, import.meta.url), new URL('../dist/clinic/' + path, import.meta.url))
+export function buildClinic(output) {
+  for (const path of paths) {
+    cpSync(new URL('../clinic/' + path, import.meta.url), new URL(path, output))
+  }
 }
