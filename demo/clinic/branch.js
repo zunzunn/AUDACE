@@ -17,7 +17,6 @@ if(main) doctors.push(
   ['Dr. Bindu Rai K M','Consultant pathologist','MBBS, MD (Pathology), Fellowship in Onco-Pathology (Kidwai)','By arrangement'],
   ['Dr. Bhavana S Nath','Consultant microbiologist','MBBS, MD (Microbiology)','By arrangement']
 )
-const services=['Hematology','Clinical biochemistry','Clinical pathology','Immunology','Serology','Microbiology','Histopathology','Cytology','Oncopathology','Molecular biology']
 function section(id,label,title,body) {
   return `<section id="${id}" class="section"><div class="container grid-12">
     <div class="section-intro"><span class="eyebrow">${label}</span><h2 class="section-title">${title}</h2></div>
@@ -58,7 +57,7 @@ ${credential('Pathologist',doctors[0][0],doctors[0][3])}${credential('Access','G
 </div></section>
 ${section('services','Our services','Laboratory testing',`
 <p>These services are available across the Siri network. Select a specialty to ask the ${name} team about a test.</p>
-<ul class="services-list">${services.map((service,i)=>`<li class="service-row"><a class="service-row__link" href="${chat+encodeURIComponent(' Do you offer '+service+' tests here?')}">
+<ul class="services-list">${services.map(([service],i)=>`<li class="service-row"><a class="service-row__link" href="${chat+encodeURIComponent(' Do you offer '+service+' tests here?')}">
 <span class="service-row__num">${String(i+1).padStart(2,'0')}</span><span class="service-row__name">${service}</span><span class="service-row__arrow">↗</span></a></li>`).join('')}</ul>`)}
 ${section('technology','Technology','Our equipment','<p>Siri laboratories use instruments from Roche, Beckman Coulter, Thermo Fisher, Mindray, ERBA, Sensacore, Tosoh and Agappe. Contact the branch for equipment and test availability.</p>')}
 ${section('specialists','Our team','Specialists',doctors.map(([person,role,qual,time])=>`

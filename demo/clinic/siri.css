@@ -58,3 +58,60 @@ b{font-size:12px;max-width:100px;text-align:center}
 .browse{margin:0;font-size:14px}
 }
 .bar img{border-radius:9% / 40%}
+
+/* Patient information, team and package comparison */
+.bar nav{gap:clamp(16px,2vw,30px)}
+.branch-meta,.package-note{display:block;font-size:14px;line-height:1.5;font-weight:400;color:#574f66;margin-top:4px}
+.branch-meta strong{font-weight:600;color:#4d336f}
+.package-link{margin-top:6px}
+.action{border-radius:28px;background:var(--purple);color:white;padding:12px 22px;margin-top:20px}
+.action:hover{background:#421d74}
+.service-grid,.filters,.award,.profile{display:grid;gap:24px;grid-template-columns:1fr 1fr}
+.service-grid{gap:0 40px;margin:30px 0;color:#574f66}
+.service-grid div{padding:16px 0;border-top:1px solid #e5e0eb}
+.service-grid strong{color:#241937}
+details{border-top:1px solid #ddd7e8}
+details p a{display:inline;overflow-wrap:anywhere}
+details li{max-width:72ch;margin-bottom:12px}
+summary{list-style:none;display:flex;gap:12px;align-items:center;cursor:pointer;padding:20px 0;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';margin-left:auto;color:var(--purple);font-size:24px;font-weight:400}
+details[open]>summary:after{content:'−'}
+summary:hover{color:var(--purple)}
+details p{margin:0 0 22px}
+#policies{margin-top:28px}
+.filters{margin-top:32px}
+label{font-weight:600}
+input,select{display:block;width:100%;min-width:0;background:white;color:inherit;font:400 16px system-ui;padding:14px 16px;border-radius:9px;border:1px solid #8b7e9f;margin-top:8px}
+.result-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.price{color:var(--purple);text-align:right;white-space:nowrap;margin-left:auto;font-variant-numeric:tabular-nums}
+.package summary{font-size:clamp(17px,2vw,23px);gap:24px}
+.package summary:after{margin:0}
+.package[open]{padding-bottom:28px}
+dl{margin:0;background:#f8f6fe;padding:12px 22px;border-radius:12px}
+dl div{display:grid;grid-template-columns:160px 1fr;padding:12px 0}
+dl div+div{border-top:1px solid #e5e0eb}
+dt{font-weight:600}
+dd{margin:0;color:#574f66;max-width:66ch}
+.profile{grid-template-columns:auto 1fr;gap:44px;padding:44px 0;scroll-margin:12px}
+.profile+.profile{border-top:1px solid #e5e0eb}
+.profile img{border-radius:50%;object-fit:cover}
+.profile h2{font-size:clamp(30px,3.6vw,43px)}
+.profile p:first-of-type{font-weight:500;color:#342747}
+.award{grid-template-columns:1fr auto;align-items:center}
+.award img{max-width:100%;height:auto}
+blockquote{margin:32px 0;padding-left:24px;border-left:3px solid var(--purple);font:italic 26px/1.4 Georgia;color:var(--purple);max-width:50ch}
+@media(max-width:960px){
+ .bar nav{display:none}
+}
+@media(max-width:700px){
+ .service-grid,.filters,.award,.profile,dl div{grid-template-columns:1fr}
+ .profile{gap:18px;padding:26px 0}
+ .profile img{width:100px;height:100px}
+ .filters{gap:15px}
+ .package summary{gap:12px}
+ .branch-meta,.package-note{font-size:13px}
+ .result-head{flex-wrap:wrap;gap:0}
+ figcaption{padding:45px 14px 14px;font-size:14px}
+ figcaption button{flex-shrink:0}
+}
