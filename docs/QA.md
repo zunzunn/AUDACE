@@ -44,3 +44,13 @@ Standalone demo/clinic/index.html. Chromium at 390 and 1440 px with reduced moti
 
 ### Dedicated Siri branch pages
 The branch chooser now links to five standalone pages, replacing the earlier inline expansion. Chromium at 390 and 1440 px with reduced motion passed simulated S N Pete nearest selection, all five manual links, matching headings, gallery image loads, internal anchors and return navigation. No horizontal overflow observed. Parent build passed separately. Phone, WhatsApp and email links were not sent or dialled.
+
+### Siri Diagnostic Lab source reconciliation, 20 December 2026
+
+[Inventory, clarification report and source register](SIRI_WEBSITE.md)
+
+- The production build passed. The new copy step includes eight public pages under `demo/dist/clinic/` without the intake sheet, source PDFs or legacy fictional clinic files. All 10 Node tests passed, including branch routing, IST schedule boundaries and media consistency.
+- Chromium 149 ran against the production files over loopback. All eight pages passed horizontal overflow, same-page anchor, local file and image decoding checks at 320, 390, 1024 and 1440 px. Reduced motion was enabled except at 1024 px. No page errors or local HTTP failures were observed. External font requests were blocked for these checks.
+- At 390 and 1440 px, checked five simulated GPS pins and denied permission, the five-slide loop, team profile count, catalogue search including no results, package branch routing, all five branch-to-catalogue links, gallery navigation using Right Arrow and Escape, enquiry branch changes, both email recipients and the four video metadata loads. Screenshot review included the homepage, branch hero, team, comparison and enquiry views.
+- Cross-checked the general DOCX against TXT, all five profile URLs, reception and WhatsApp numbers, postal codes and landmarks, KPME IDs and dates, three board IDs and dates, and all 11 brochure price pairs. Reviewed contact sheets of 87 photos and sampled frames of 53 videos. Compared the selected branch and slideshow images to the original folder contents.
+- No real GPS, calls, WhatsApp or mail delivery, Google review retrieval, external credential validation, real-device Safari pass or public deployment. No video soundtrack review. The inventory records unresolved details, including reports that were not supplied.
