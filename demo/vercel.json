@@ -1,0 +1,16 @@
+{
+  "redirects": [
+    {
+      "source": "/lander",
+      "has": [{ "type": "host", "value": "siridiagnostics.com" }],
+      "destination": "/index.html",
+      "permanent": false
+    },
+    {
+      "source": "/lander",
+      "has": [{ "type": "host", "value": "www.siridiagnostics.com" }],
+      "destination": "/index.html",
+      "permanent": false
+    }
+  ]
+}
