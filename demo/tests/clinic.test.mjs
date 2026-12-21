@@ -13,7 +13,7 @@ const [main, pete, ...others] = branches
 
 test('Five Siri profiles retain the supplied map pins, mobile numbers and branch registrations', () => {
   const expected = [
-    ['talur-road', '7844998844', '9900553734', 15.156469, 76.9279085, 'BEL00787ALMDL', undefined],
+    ['talur-road', '7844998844', '7844998844', 15.156469, 76.9279085, 'BEL00787ALMDL', undefined],
     ['sn-pete', '9482931334', '9482931334', 15.1472417, 76.9347277, 'BEL00763ALMDL', undefined],
     ['hospete', '9900553734', '9900553734', 15.2658823, 76.3960427, 'VIJ00361ALMDL', '209010'],
     ['gangavathi', '9482330735', '9482330735', 15.4350429, 76.5365493, 'KPL00457ALMDL', '212154'],

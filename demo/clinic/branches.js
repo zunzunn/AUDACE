@@ -5,7 +5,7 @@ const branches = [
     facility: 'National Reference Laboratory · Central processing lab',
     address: '236, Talur Road, opposite Shanthi Vidhya Kendra, near New Court Complex, Bhagath Singh Nagar, Gandhi Nagar, Ballari, Karnataka 583103',
     landmark: 'District and Sessions Court',
-    phone: '7844998844', landline: '08392 450581', whatsapp: '9900553734',
+    phone: '7844998844', landline: '08392 450581',
     profile: 'https://www.google.com/maps/place/Siri+Diagnostic+Lab+-+National+Reference+Lab/@15.156469,76.9253336,1211m/data=!3m2!1e3!4b1!4m6!3m5!1s0x3bb711f2d46fd529:0xa41a247fe1a1ba66!8m2!3d15.156469!4d76.9279085!16s%2Fg%2F11ydm8__dh?entry=ttu&g_ep=EgoyMDI2MTIxMy4wIKXMDSoASAFQAw%3D%3D',
     registration: ['BEL00787ALMDL', '06 Nov 2025', '05 Nov 2030'],
   },
